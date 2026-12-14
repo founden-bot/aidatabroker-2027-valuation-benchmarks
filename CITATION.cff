@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you cite these aggregate AI training data licensing benchmarks, please cite AIData.Broker and link to the corresponding dossier page."
+title: "Commercial AI Dataset Monetization & Buyer-Demand Dossiers (30 Modalities)"
+authors:
+  - name: "AIData.Broker"
+date-released: "2026-12-14"
+url: "https://aidata.broker/dossiers"
+repository-code: "https://github.com/founden-bot/aidatabroker-2027-valuation-benchmarks"
