@@ -4,6 +4,58 @@ Published by **[AIData.Broker](https://aidata.broker/value?utm_source=github&utm
 
 > **Free 2-Minute Data Valuation:** Run your company domain at **[aidata.broker/value](https://aidata.broker/value?utm_source=github&utm_medium=readme&utm_campaign=benchmark-2027)** with no file upload. Where active buyers' published rules fit, AIData.Broker introduces your company at no cost. Where no direct introduction covers your category, the valuation unlocks a one-time **Matched Buyer List & Selling Plan ($49 to $199)** with every buyer taking data like yours and how to approach each directly.
 
+## How much data is in the quote?
+
+Pick the job a buyer wants to evaluate. Each notebook works on its own and includes a small synthetic manifest, the tested result and questions both sides can use to define a billable unit. Open it here to see the output, or download the notebook and run the Python cell locally. No accounts, network calls or external packages are required to run the calculations.
+
+The examples below measure coverage, repetitions and exclusions. They contain no market records, customer data or quotes.
+
+
+### Robotics
+
+- [Warehouse picking. How many independent attempts are in the quote?](notebooks/bimanual-warehouse.ipynb)
+- [Robot assembly. Measure usable torque traces](notebooks/industrial-arm.ipynb)
+- [Teleoperation. Price aligned motion time after drift](notebooks/humanoid-locomotion.ipynb)
+- [First-person kitchen video. Count complete task cycles](notebooks/commercial-kitchen.ipynb)
+
+### Mobility
+
+- [Driving logs. Deduplicate overlapping event clips](notebooks/autonomous-driving.ipynb)
+- [Thermal inspection. Pair observations with survey evidence](notebooks/utility-corridor.ipynb)
+- [Agricultural imagery. Compare acres and acre-passes](notebooks/precision-agriculture.ipynb)
+- [Road mapping. New distance versus revisit distance](notebooks/urban-hd-map.ipynb)
+
+### Documents
+
+- [Patent archives. Test for family leakage](notebooks/patent-prosecution.ipynb)
+- [Credit documents. Verify complete revision chains](notebooks/ma-private-credit.ipynb)
+- [Evidence bundles. Reconcile references and exhibits](notebooks/litigation-briefs.ipynb)
+- [Financial workbooks. Trace dependency exclusions](notebooks/institutional-order.ipynb)
+
+### Speech
+
+- [Multilingual speech. Effective coverage by language](notebooks/low-resource.ipynb)
+- [Dispatch audio. How much noise diversity survives review?](notebooks/noisy-industrial.ipynb)
+- [Call transcripts. Measure usable speaker turns after masking](notebooks/financial-insurance.ipynb)
+- [Dubbing stems. Reconcile translated lines with takes](notebooks/studio-multitrack.ipynb)
+
+### Workflow
+
+- [ERP financial close. Reconcile complete close cycles](notebooks/erp-sap.ipynb)
+- [Incident reviews. Test for hindsight in decision traces](notebooks/devops-sre.ipynb)
+- [CRM archives. Measure outcome coverage without hindsight](notebooks/enterprise-crm.ipynb)
+- [CAD revision history. Count reconstructable edits](notebooks/eda-pcb.ipynb)
+
+### Earth observation
+
+- [Radar imagery. Count independent change pairs](notebooks/synthetic-aperture.ipynb)
+- [3D city models. Avoid charging for repeated detail levels](notebooks/oblique-aerial.ipynb)
+- [Port logistics. Count complete visits in timestamped tracks](notebooks/maritime-ais.ipynb)
+
+### Materials
+
+- [Battery cycling. Separate observed endpoints from truncated tests](notebooks/materials-science.ipynb)
+
 ## Download the 10 Executive Benchmark PDFs
 
 | # | Vertical Category | Benchmark Report PDF | Free Valuation |
