@@ -2,9 +2,13 @@
 
 Published by **[AIData.Broker](https://aidata.broker/value?utm_source=github&utm_medium=readme&utm_campaign=benchmark-2027)** | December 2026
 
-> **Free 2-Minute Data Valuation:** Run your company domain at **[aidata.broker/value](https://aidata.broker/value?utm_source=github&utm_medium=readme&utm_campaign=benchmark-2027)** with no file upload. Where active buyers' published rules fit, AIData.Broker introduces your company at no cost. Where no direct introduction covers your category, the valuation unlocks a one-time **Matched Buyer List & Selling Plan ($49 to $199)** with every buyer taking data like yours and how to approach each directly.
+[Value your company’s data](https://aidata.broker/value?utm_source=github&utm_medium=readme&utm_campaign=quote-units) without sharing files. Introductions are free when a partner fits. Eligible owners without a match can buy a tailored list of other buyers and a selling plan.
 
 ## How much data is in the quote?
+
+**Selling an evaluation environment?** [Size a paid pilot](notebooks/agent-pilot.ipynb) using exact sampling probabilities. The example separates independent task families from cosmetic variants, then tests how many families a reviewer needs to inspect.
+
+[Download the eight printable field notes](https://github.com/founden-bot/aidatabroker-2027-valuation-benchmarks/releases/tag/v2026.12.15) to compare two scopes against a fixed fee and record which units each side accepts.
 
 Pick the job a buyer wants to evaluate. Each notebook works on its own and includes a small synthetic manifest, the tested result and questions both sides can use to define a billable unit. Open it here to see the output, or download the notebook and run the Python cell locally. No accounts, network calls or external packages are required to run the calculations.
 
@@ -74,16 +78,16 @@ The examples below measure coverage, repetitions and exclusions. They contain no
 ## Live Market Resources
 
 - **Free Company Data Valuation & Buyer Match:** [https://aidata.broker/value](https://aidata.broker/value?utm_source=github&utm_medium=readme&utm_campaign=benchmark-2027)
-- **Public Price Board (1,779 tracked price points):** [https://aidata.broker/prices](https://aidata.broker/prices?utm_source=github&utm_medium=readme&utm_campaign=benchmark-2027)
-- **Active AI Data Buyers (48 registered buyers):** [https://aidata.broker/buyers](https://aidata.broker/buyers?utm_source=github&utm_medium=readme&utm_campaign=benchmark-2027)
-- **Disclosed Commercial Deals (137 deals):** [https://aidata.broker/deals](https://aidata.broker/deals?utm_source=github&utm_medium=readme&utm_campaign=benchmark-2027)
-- **Market Data Licence ($490/month or $4,900/year):** [https://aidata.broker/datasets](https://aidata.broker/datasets)
+- **Public Price Board** [https://aidata.broker/prices](https://aidata.broker/prices?utm_source=github&utm_medium=readme&utm_campaign=benchmark-2027)
+- **Active AI Data Buyers** [https://aidata.broker/buyers](https://aidata.broker/buyers?utm_source=github&utm_medium=readme&utm_campaign=benchmark-2027)
+- **Disclosed Commercial Deals** [https://aidata.broker/deals](https://aidata.broker/deals?utm_source=github&utm_medium=readme&utm_campaign=benchmark-2027)
+- **Market Data Licence** [https://aidata.broker/datasets](https://aidata.broker/datasets)
 
 ## Copyright & Licensing Notice (All Rights Reserved)
 
-Copyright 2026 O-mega Enterprise, Inc., operator of AIData.Broker. **All Rights Reserved.**
+AIData.Broker, 2026. **All rights reserved.**
 
-These PDFs are public executive benchmark excerpts containing aggregate figures and selected public rows only. No open-data, CC BY, scraping, or redistribution licence is granted. Full market tables are sold exclusively under the AIData.Broker Market Data Licence. Contact: hello@aidata.broker.
+The field notes and notebooks use synthetic examples. The earlier executive benchmarks contain aggregate figures and selected public rows only. No open-data, CC BY, scraping, or redistribution licence is granted. Full market tables are sold exclusively under the AIData.Broker Market Data Licence. Contact: hello@aidata.broker.
 
 ## 30 Modality-Specific Commercial Dataset Dossiers (Updated Dec 2026)
 
