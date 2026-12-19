@@ -101,3 +101,13 @@ Explore all 30 modality-specific licensing rate, rights-clearance, and sample-ma
 - **Enterprise Software Workflows** (4): [ERP (SAP / NetSuite) Financial-Close Workflows](https://aidata.broker/dossiers/erp-sap-netsuite-financial-close-workflows), [DevOps & SRE Incident-Remediation Traces](https://aidata.broker/dossiers/devops-sre-incident-remediation-traces), [Enterprise CRM Multi-Quarter Deal Trajectories](https://aidata.broker/dossiers/enterprise-crm-multi-quarter-deal-trajectories), [EDA/PCB & Mechanical CAD Revision Histories](https://aidata.broker/dossiers/eda-pcb-mechanical-cad-revision-histories)
 - **Satellite & Geospatial** (3): [Satellite SAR Change-Detection Time Series](https://aidata.broker/dossiers/synthetic-aperture-radar-sar-change-detection), [Oblique Aerial 3D Urban Digital-Twin Meshes](https://aidata.broker/dossiers/oblique-aerial-3d-urban-digital-twin-meshes), [Maritime AIS & Port-Logistics Vessel Telemetry](https://aidata.broker/dossiers/maritime-ais-port-logistics-vessel-telemetry)
 - **Scientific Wet-Lab Data** (3): [Protein Structure, Cryo-EM & Binding Assays](https://aidata.broker/dossiers/protein-structure-cryo-em-binding-assay-datasets), [HTS & ADMET Chemistry Libraries](https://aidata.broker/dossiers/high-throughput-screening-admet-chemistry-libraries), [Materials Science XRD & Battery Cycling Telemetry](https://aidata.broker/dossiers/materials-science-xrd-battery-cycling-telemetry)
+
+## Query Live Rates & Buyer Terms from Claude, Gemini, Cursor, or Python
+
+Want live sourced market rates, active buyer terms, disclosed licensing deals, and SaaS export rules inside your AI assistant or Python scripts?
+
+- **Remote MCP Server (Streamable HTTP, free read-only access):** `https://aidata.broker/mcp` ([setup guide](https://aidata.broker/mcp-server?utm_source=github&utm_medium=readme&utm_campaign=benchmark-2027))
+- **Claude Code Plugin, Gemini CLI Extension & Python SDK:** [`founden-bot/aidatabroker-mcp`](https://github.com/founden-bot/aidatabroker-mcp)
+- **A2A Agent Card:** `https://aidata.broker/.well-known/agent-card.json`
+- **Enterprise AI-Lab Data Sourcing (No Buyer Fee):** [aidata.broker/acquire](https://aidata.broker/acquire?utm_source=github&utm_medium=readme&utm_campaign=benchmark-2027)
+- **Market Data Licence (All 18 Tables via API, CSV, JSON & MCP):** [aidata.broker/datasets](https://aidata.broker/datasets?utm_source=github&utm_medium=readme&utm_campaign=benchmark-2027)
