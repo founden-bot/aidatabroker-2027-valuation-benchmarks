@@ -1,8 +1,22 @@
 # 2026-2027 AI Training Data Valuation & Buyer-Demand Benchmark Reports
 
-Published by **[AIData.Broker](https://aidata.broker/value?utm_source=github&utm_medium=readme&utm_campaign=benchmark-2027)** | December 2026
+Published by **[AIData.Broker](https://aidata.broker/value?utm_source=github&utm_medium=readme&utm_campaign=benchmark-2027)** | Updated January 2027
 
 [Value your company’s data](https://aidata.broker/value?utm_source=github&utm_medium=readme&utm_campaign=quote-units) without sharing files. Introductions are free when a partner fits. Eligible owners without a match can buy a tailored list of other buyers and a selling plan.
+
+
+## January 2027 Valuation Summary (703 Companies Valued)
+
+Across **703 companies** valued on [AIData.Broker](https://aidata.broker/valuation-findings?utm_source=github&utm_medium=readme&utm_campaign=benchmark-2027) since 16 October 2026 (counted 30 December 2026; estimates against public market prices, no company named), the median valuation across **329 company-record archives** is **$60,000**:
+
+| Company size | Median valuation | Middle half (p25 to p75) |
+| --- | --- | --- |
+| 1 to 9 people | $13,000 | $8,200 to $20,000 |
+| 10 to 49 people | $38,000 | $21,000 to $75,000 |
+| 50 to 199 people | $140,000 | $86,000 to $200,000 |
+| 200 people or more | $210,000 | $120,000 to $350,000 |
+
+Data holders can [estimate what their archive is worth free at aidata.broker/value](https://aidata.broker/value?utm_source=github&utm_medium=readme&utm_campaign=benchmark-2027) without uploading raw files, and request free introductions to every matching AI data buyer.
 
 ## How much data is in the quote?
 
