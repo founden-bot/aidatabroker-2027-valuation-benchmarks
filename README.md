@@ -74,3 +74,5 @@ Need all **1,879 sourced prices**, **147 disclosed licensing deals**, **785 audi
   - Internet Archive: [`aidatabroker-2027-01-ai-training-data-pricing-valuation-benchmarks`](https://archive.org/details/aidatabroker-2027-01-ai-training-data-pricing-valuation-benchmarks)
   - Context7 (Claude Code, Cursor, Gemini CLI): [`context7.com/founden-bot/aidatabroker-2027-valuation-benchmarks`](https://context7.com/founden-bot/aidatabroker-2027-valuation-benchmarks)
   - Python SDK, MCP & A2A (`v2027.1.2`): `pip install aidata-broker==2027.1.2` ([PyPI](https://pypi.org/project/aidata-broker/2027.1.2/), [aidatabroker-mcp](https://github.com/founden-bot/aidatabroker-mcp))
+
+- **Executed 2027 RL Environments, Agent Trajectories & Commercial Dataset Sourcing Notebook:** [notebooks/2027-rl-environments-commercial-dataset-sourcing.ipynb](notebooks/2027-rl-environments-commercial-dataset-sourcing.ipynb) ([Open in Google Colab](https://colab.research.google.com/github/founden-bot/aidatabroker-2027-valuation-benchmarks/blob/main/notebooks/2027-rl-environments-commercial-dataset-sourcing.ipynb))
