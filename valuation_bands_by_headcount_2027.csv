@@ -1,0 +1,5 @@
+headcount_band,holders_observed,p25_usd,median_usd,p75_usd,source_url
+1-9,66,6800,13000,19000,https://aidata.broker/valuation-findings
+10-49,147,21000,39000,84000,https://aidata.broker/valuation-findings
+50-199,83,85000,130000,200000,https://aidata.broker/valuation-findings
+200+,59,120000,220000,350000,https://aidata.broker/valuation-findings
