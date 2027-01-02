@@ -1,0 +1,148 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "dct": "http://purl.org/dc/terms/",
+    "sc": "https://schema.org/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "field": "cr:field",
+    "fileObject": "cr:fileObject",
+    "recordSet": "cr:recordSet",
+    "source": "cr:source",
+    "extract": "cr:extract",
+    "column": "cr:column"
+  },
+  "@type": "sc:Dataset",
+  "dct:conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "aidatabroker-2027-ai-training-data-pricing-and-licensing-benchmarks",
+  "description": "Primary-sourced 2027 AI training data pricing benchmarks (1,879 observations across 1,267 primary sources), robotics teleoperation ($31 to $62/hr), spec-matched robotics ($6 to $21/hr), multimodal video ($33/hr median), speech ($73/hr median), source code ($2,121/repo), and company records ($300K median offer), plus 785 audited commercial dataset cards and 52 tracked commercial buyers.",
+  "url": "https://aidata.broker/prices",
+  "sameAs": [
+    "https://zenodo.org/records/25896381",
+    "https://www.openml.org/d/48787",
+    "https://www.dolthub.com/repositories/aidatabroker/ai-training-data-benchmarks-2027",
+    "https://aidatabroker.readthedocs.io/en/latest/robotics-and-rl-environments/",
+    "https://www.are.na/aidata-broker/2027-ai-training-data-licensing-robotics-multimodal-benchmarks"
+  ],
+  "version": "2027.1.2",
+  "datePublished": "2027-01-02",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "AIData.Broker (O-mega Enterprise, Inc.)",
+    "url": "https://aidata.broker"
+  },
+  "keywords": [
+    "AI training data pricing",
+    "robotics teleoperation datasets",
+    "RL environments",
+    "multimodal datasets",
+    "California AB 2013",
+    "commercial dataset licensing"
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "benchmarks-2027-csv",
+      "name": "benchmarks_2027.csv",
+      "contentUrl": "https://raw.githubusercontent.com/founden-bot/aidatabroker-2027-valuation-benchmarks/main/benchmarks_2027.csv",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "valuation-bands-csv",
+      "name": "valuation_bands_by_headcount_2027.csv",
+      "contentUrl": "https://raw.githubusercontent.com/founden-bot/aidatabroker-2027-valuation-benchmarks/main/valuation_bands_by_headcount_2027.csv",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "buyer-demand-csv",
+      "name": "dec-2026-public-buyer-demand-summary.csv",
+      "contentUrl": "https://raw.githubusercontent.com/founden-bot/aidatabroker-2027-valuation-benchmarks/main/dec-2026-public-buyer-demand-summary.csv",
+      "encodingFormat": "text/csv"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "modality_pricing_benchmarks_2027",
+      "name": "modality_pricing_benchmarks_2027",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "name": "modality",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "benchmarks-2027-csv"
+            },
+            "extract": {
+              "column": "modality"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "benchmark_metric",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "benchmarks-2027-csv"
+            },
+            "extract": {
+              "column": "benchmark_metric"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "value_usd_2027",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "benchmarks-2027-csv"
+            },
+            "extract": {
+              "column": "value_usd_2027"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "unit",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "benchmarks-2027-csv"
+            },
+            "extract": {
+              "column": "unit"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "name": "source_url",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "benchmarks-2027-csv"
+            },
+            "extract": {
+              "column": "source_url"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
