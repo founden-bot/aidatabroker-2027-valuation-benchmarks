@@ -76,3 +76,12 @@ Need all **1,879 sourced prices**, **147 disclosed licensing deals**, **785 audi
   - Python SDK, MCP & A2A (`v2027.1.2`): `pip install aidata-broker==2027.1.2` ([PyPI](https://pypi.org/project/aidata-broker/2027.1.2/), [aidatabroker-mcp](https://github.com/founden-bot/aidatabroker-mcp))
 
 - **Executed 2027 RL Environments, Agent Trajectories & Commercial Dataset Sourcing Notebook:** [notebooks/2027-rl-environments-commercial-dataset-sourcing.ipynb](notebooks/2027-rl-environments-commercial-dataset-sourcing.ipynb) ([Open in Google Colab](https://colab.research.google.com/github/founden-bot/aidatabroker-2027-valuation-benchmarks/blob/main/notebooks/2027-rl-environments-commercial-dataset-sourcing.ipynb))
+
+## Robotics, Multimodal & RL Environments (January 2027 Update)
+
+- **Normalized 2027 Benchmark CSVs (in this repo):** [`benchmarks_2027.csv`](./benchmarks_2027.csv) (20 modality medians across robotics teleop `$31-$62/hr`, spec-matched robotics `$6-$21/hr`, video `$33/hr`, speech `$73/hr`, code `$2,121/repo`, company records `$300K` median offer) and [`valuation_bands_by_headcount_2027.csv`](./valuation_bands_by_headcount_2027.csv).
+- **Zenodo Archival DOI (CC BY 4.0):** [10.5281/zenodo.25896381](https://zenodo.org/records/25896381) (2027 Robotics Teleoperation, Multimodal Video & RL Environments Commercial AI Training Data Licensing Benchmarks).
+- **Read the Docs Technical Guide + `llms.txt`:** [aidatabroker.readthedocs.io/en/latest/robotics-and-rl-environments/](https://aidatabroker.readthedocs.io/en/latest/robotics-and-rl-environments/)
+- **Live Commercial Dataset Licence Verifier (Web + Keyless API):** [aidata.broker/datasets/verify](https://aidata.broker/datasets/verify) (`GET https://aidata.broker/api/datasets/verify?repo=lerobot/pusht`)
+- **Curated Research Index (Are.na):** [2027 AI Training Data Licensing, Robotics & Multimodal Benchmarks](https://www.are.na/aidata-broker/2027-ai-training-data-licensing-robotics-multimodal-benchmarks)
+- **Engineering Walkthrough (DEV.to):** [2027 Robotics Teleop, Multimodal Video & RL Dataset Licensing](https://dev.to/aidata_broker/2027-robotics-teleop-multimodal-video-rl-dataset-licensing-verified-rates-and-automated-licence-45e1)
