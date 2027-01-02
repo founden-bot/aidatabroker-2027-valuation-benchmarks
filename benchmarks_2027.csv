@@ -1,0 +1,21 @@
+modality,benchmark_metric,value_usd_2027,unit,source_url
+robotics,bulk_recording_rate,0.79 to 3.00,USD per hour of recording,https://aidata.broker/licensable-datasets/robotics
+robotics,spec_matched_rate,6.00 to 21.00,USD per hour of recording,https://aidata.broker/licensable-datasets/robotics
+robotics,teleoperation_rate,31.00 to 62.00,USD per hour of recording,https://aidata.broker/licensable-datasets/robotics
+video,median_licence_rate,33.00,USD per hour of video,https://aidata.broker/prices
+video,creator_offer_median,95.00,USD per hour of video,https://aidata.broker/prices
+video,commissioned_video_median,32.00,USD per hour of video,https://aidata.broker/prices
+audio,median_licence_rate,73.00,USD per hour of audio,https://aidata.broker/prices
+audio,listing_rate_median,178.00,USD per hour of audio,https://aidata.broker/prices
+audio,call_centre_iqr,2.81 to 21.00,USD per hour of audio,https://aidata.broker/prices
+audio,arms_length_asr_recognition_median,71.00,USD per hour of audio,https://aidata.broker/prices
+audio,arms_length_voice_median,3040.00,USD per hour of audio,https://aidata.broker/prices
+images,median_licence_rate,0.014,USD per image,https://aidata.broker/prices
+images,median_listing_rate,1.19,USD per image,https://aidata.broker/prices
+source_code,offer_per_repository_median,2121.00,USD per repository,https://aidata.broker/prices
+source_code,offer_per_company_median,158000.00,USD per company,https://aidata.broker/prices
+company_records,offer_per_company_median,300000.00,USD per company,https://aidata.broker/prices
+company_records,licence_per_company_median,120000.00,USD per company,https://aidata.broker/prices
+company_records,offer_per_company_iqr,131000.00 to 548000.00,USD per company,https://aidata.broker/prices
+text,licence_per_book_or_title_median,1587.00,USD per book or title,https://aidata.broker/prices
+text,publisher_contract_per_year_median,13000000.00,USD per contract year,https://aidata.broker/prices
