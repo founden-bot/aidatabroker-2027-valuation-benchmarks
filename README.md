@@ -65,3 +65,12 @@ Need all **1,879 sourced prices**, **147 disclosed licensing deals**, **785 audi
 ---
 
 *All rights reserved. Aggregate figures above may be quoted with attribution to AIData.Broker. Underlying row-level market tables are licensed under the [AIData.Broker Market Data Licence](https://aidata.broker/legal/terms#market-data); republishing or reselling tables is not licensed.*
+## January 2027 RL Environments & 785-Dataset Licensing Benchmarks
+
+- **[2027 RL Environments Market Map & Commercial Dataset Licensing Benchmarks](rl-environments-and-commercial-datasets-2027.md):** 91 RL environment builders across 15 domains and commercial training-rights breakdown across 785 audited datasets ([interactive map](https://aidata.broker/best/rl-environments-market-map), [licensable catalog](https://aidata.broker/licensable-datasets)).
+- **Persistent Mirrors & ML Indexes:**
+  - Zenodo DOI: [`10.5281/zenodo.25889919`](https://doi.org/10.5281/zenodo.25889919)
+  - OpenML: [`https://www.openml.org/d/48786`](https://www.openml.org/d/48786)
+  - Internet Archive: [`aidatabroker-2027-01-ai-training-data-pricing-valuation-benchmarks`](https://archive.org/details/aidatabroker-2027-01-ai-training-data-pricing-valuation-benchmarks)
+  - Context7 (Claude Code, Cursor, Gemini CLI): [`context7.com/founden-bot/aidatabroker-2027-valuation-benchmarks`](https://context7.com/founden-bot/aidatabroker-2027-valuation-benchmarks)
+  - Python SDK, MCP & A2A (`v2027.1.2`): `pip install aidata-broker==2027.1.2` ([PyPI](https://pypi.org/project/aidata-broker/2027.1.2/), [aidatabroker-mcp](https://github.com/founden-bot/aidatabroker-mcp))
