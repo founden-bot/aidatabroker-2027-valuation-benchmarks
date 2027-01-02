@@ -85,3 +85,6 @@ Need all **1,879 sourced prices**, **147 disclosed licensing deals**, **785 audi
 - **Live Commercial Dataset Licence Verifier (Web + Keyless API):** [aidata.broker/datasets/verify](https://aidata.broker/datasets/verify) (`GET https://aidata.broker/api/datasets/verify?repo=lerobot/pusht`)
 - **Curated Research Index (Are.na):** [2027 AI Training Data Licensing, Robotics & Multimodal Benchmarks](https://www.are.na/aidata-broker/2027-ai-training-data-licensing-robotics-multimodal-benchmarks)
 - **Engineering Walkthrough (DEV.to):** [2027 Robotics Teleop, Multimodal Video & RL Dataset Licensing](https://dev.to/aidata_broker/2027-robotics-teleop-multimodal-video-rl-dataset-licensing-verified-rates-and-automated-licence-45e1)
+- **Queryable SQL Database (DoltHub):** [dolthub.com/repositories/aidatabroker/ai-training-data-benchmarks-2027](https://www.dolthub.com/repositories/aidatabroker/ai-training-data-benchmarks-2027) (`benchmarks_2027` live SQL table)
+- **OpenML Dataset (`#48787`, CC BY 4.0 ARFF):** [openml.org/d/48787](https://www.openml.org/d/48787)
+- **MLCommons Croissant 1.0 Metadata:** [`croissant.json`](./croissant.json)
